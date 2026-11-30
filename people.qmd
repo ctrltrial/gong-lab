@@ -83,7 +83,7 @@ Yale School of Medicine
 :::
 
 ::: {.g-col-12 .g-col-md-9}
-### Robert Ke
+### [Robert Ke](https://robertke-yale.github.io/)
 
 **Graduate Student and Research Assistant**  
 Yale School of Public Health
