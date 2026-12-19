@@ -1,5 +1,33 @@
 [
   {
+    "objectID": "people.html",
+    "href": "people.html",
+    "title": "People",
+    "section": "",
+    "text": "Associate Research Scientist\nDepartment of Medical Oncology and Hematology\nYale School of Medicine · Yale Cancer Center\nGuannan Gong leads research at the intersection of clinical informatics, artificial intelligence, and oncology. His work focuses on digital phenotyping from electronic health records, clinical trial patient matching, and scalable NLP methods for structuring trial eligibility criteria. He is the founder of CtrlTrial, which translates lab research into tools for real-time clinical trial recruitment.\nEducation\n\nPhD, Computational Biology and Bioinformatics — Yale University (2021)\nMS, Computer Science — Columbia University (2009)\n\nContact: guannan.gong@yale.edu · Yale profile · ORCID 0000-0002-4972-6705"
+  },
+  {
+    "objectID": "people.html#principal-investigator",
+    "href": "people.html#principal-investigator",
+    "title": "People",
+    "section": "",
+    "text": "Associate Research Scientist\nDepartment of Medical Oncology and Hematology\nYale School of Medicine · Yale Cancer Center\nGuannan Gong leads research at the intersection of clinical informatics, artificial intelligence, and oncology. His work focuses on digital phenotyping from electronic health records, clinical trial patient matching, and scalable NLP methods for structuring trial eligibility criteria. He is the founder of CtrlTrial, which translates lab research into tools for real-time clinical trial recruitment.\nEducation\n\nPhD, Computational Biology and Bioinformatics — Yale University (2021)\nMS, Computer Science — Columbia University (2009)\n\nContact: guannan.gong@yale.edu · Yale profile · ORCID 0000-0002-4972-6705"
+  },
+  {
+    "objectID": "people.html#team",
+    "href": "people.html#team",
+    "title": "People",
+    "section": "Team",
+    "text": "Team\n\n\n\n\n\nJessica Liu\nPostgraduate Associate\nYale Cancer Center\nYale School of Medicine\nContact: jessica.liu.jl3722@yale.edu · Yale profile\n\n\n\n\n\n\n\nMichelle Song, MS\nPostgraduate Associate\nYale School of Medicine\nContact: michelle.song@yale.edu\n\n\n\n\n\n\n\nRobert Ke\nGraduate Student and Research Assistant\nYale School of Public Health\nContact: robert.ke@yale.edu\n\n\n\n\n\n\n\nYujie Zhang\nGraduate Student and Research Assistant\nYale School of Public Health\nContact: yujie.zhang@yale.edu\n\n\n\n\n\n\n\nKate Qi, MS\nResearch Assistant\nYale School of Medicine\nContact: qiplankton@outlook.com\n\n\n\n\n\n\n\nYiqi Liu\nGraduate Student and Research Assistant\nYale School of Public Health\nContact: yiqi.liu@yale.edu\n\n\n\n\n\n\n\nZhang Chen\nGraduate Student and Research Assistant\nYale School of Public Health\nContact: zhang.chen@yale.edu\n\n\n\n\n\n\n\nLeon Liu\nGraduate Student and Research Assistant\nYale School of Public Health\nContact: leon.liu@yale.edu"
+  },
+  {
+    "objectID": "people.html#alumni",
+    "href": "people.html#alumni",
+    "title": "People",
+    "section": "Alumni",
+    "text": "Alumni\nWe are grateful to former students and trainees who contributed to Gong Lab research during their time at Yale.\n\nJustin Xie — Yale College; clinical trial eligibility criteria NLP framework (JMIR Research Protocols, 2026)\nJeet Parikh — Yale College; clinical trial eligibility criteria NLP framework (JMIR Research Protocols, 2026)\nSameer Pandya, MS — Data Scientist; clinical trial patient matching and real-world EHR data informatics"
+  },
+  {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
@@ -25,14 +53,14 @@
     "href": "publications.html#preprints-under-review",
     "title": "Publications",
     "section": "Preprints & under review",
-    "text": "Preprints & under review\nTRACE: Target-Trial Relevance Assessment and Compatibility-Guided Evidence Synthesis\nWei W, Ke L, Tang T, Challa P, Gupta TR, Gong G, Roychoudhury S, Sundar R.\narXiv 2026. arXiv:2611.16870\nFramework for selecting compatible external trials and synthesizing control-arm survival benchmarks for oncology trial design.\n\nStochIKM: Automated High-Fidelity Reconstruction of Individual Patient Data from Published Kaplan–Meier Curves\nKe L, Zelterman D, Wei W, Gong G.\narXiv 2026. arXiv:2610.29122\nStochastic algorithm for reconstructing admissible individual patient datasets from published Kaplan–Meier figures with explicit fidelity constraints.\n\nCARB: A Covariate-Assessed Robust Borrowing Strategy with Literature-Informed Prior Weights for External Data\nLiang J, Gong G, Roychoudhury S, Wei W.\narXiv 2026. arXiv:2608.28810\nDesign-stage framework for assigning source-specific prior weights when borrowing external control data based on baseline covariate compatibility.\n\nLearning from Literature: Integrating LLMs and Bayesian Hierarchical Modeling for Oncology Trial Design\nGong G, Roychoudhury S, Meisner A, Pusztai L, Goldberg SB, Wei W.\narXiv 2026. arXiv:2602.08172\nPreprint describing the LEAD-ONC methodological framework for evidence-driven oncology trial design.\n\nTrialChain: A Blockchain-Based Platform to Validate Data Integrity in Large Biomedical Research Studies\nDai H, Young HP, Durant TJS, Gong G, Kang M, Krumholz HM, Schulz WL, Jiang L.\narXiv 2018. arXiv:1807.03662"
+    "text": "Preprints & under review\nTRACE: Target-Trial Relevance Assessment and Compatibility-Guided Evidence Synthesis\nWei W, Ke L, Tang T, Challa P, Gupta TR, Gong G, Roychoudhury S, Sundar R.\narXiv 2026. arXiv:2611.16870\nFramework for selecting compatible external trials and synthesizing control-arm survival benchmarks for oncology trial design.\n\nStochIKM: Automated High-Fidelity Reconstruction of Individual Patient Data from Published Kaplan–Meier Curves\nKe L, Song M, Zhang Y, Zelterman D, Wei W, Gong G.\narXiv 2026. arXiv:2610.29122\nStochastic algorithm for reconstructing admissible individual patient datasets from published Kaplan–Meier figures with explicit fidelity constraints.\n\nCARB: A Covariate-Assessed Robust Borrowing Strategy with Literature-Informed Prior Weights for External Data\nLiang J, Gong G, Roychoudhury S, Wei W.\narXiv 2026. arXiv:2608.28810\nDesign-stage framework for assigning source-specific prior weights when borrowing external control data based on baseline covariate compatibility.\n\nLearning from Literature: Integrating LLMs and Bayesian Hierarchical Modeling for Oncology Trial Design\nGong G, Roychoudhury S, Meisner A, Pusztai L, Goldberg SB, Wei W.\narXiv 2026. arXiv:2602.08172\nPreprint describing the LEAD-ONC methodological framework for evidence-driven oncology trial design.\n\nTrialChain: A Blockchain-Based Platform to Validate Data Integrity in Large Biomedical Research Studies\nDai H, Young HP, Durant TJS, Gong G, Kang M, Krumholz HM, Schulz WL, Jiang L.\narXiv 2018. arXiv:1807.03662"
   },
   {
     "objectID": "publications.html#selected-conference-abstracts-presentations",
     "href": "publications.html#selected-conference-abstracts-presentations",
     "title": "Publications",
     "section": "Selected conference abstracts & presentations",
-    "text": "Selected conference abstracts & presentations\nPatient- and Clinician-Informed Development of an Epic-Integrated ePRO Tool to Support CDK4/6 Inhibitor Persistence\nCaetano ML, Taghzout S, Gong G, Liu J, Lustberg MB.\nJCO Oncology Practice 2026; 22(10_suppl):418.\n\nAutomated Eligibility Screening for Adjuvant CDK4/6 Inhibitors in High-Risk HR+/HER2− Early Breast Cancer Using Natural Language Processing\nLiu J, Pandya S, Brown BR, Caetano ML, Taghzout S, Ramos M, Hood A, Zummo M, Wei W, Legare R, Lustberg M, Gong G.\nASCO Annual Meeting, 2026. Journal of Clinical Oncology 2026; 44(16_suppl):e23303.\n\nLearning from the Literature: An AI-Assisted Bayesian Framework for Evidence-Driven Oncology Trial Design\nGong G, Roychoudhury S, Meisner A, Pusztai L, Goldberg SB, Wei W.\nASCO Annual Meeting, 2026. Journal of Clinical Oncology 2026; 44(16_suppl):e23010.\n\nAssociation Between Area Deprivation Index (ADI) and Treatment Persistence with CDK4/6 Inhibitors in HR+/HER2− Breast Cancer\nCaetano ML, Liu J, Brown BR, Gong G, Pandya S, Taghzout S, Ramos M, et al.\nAACR Annual Meeting, 2026. Cancer Research 2026; 86(7_Supplement):6648.\n\nReal-World Persistence with CDK4/6 Inhibitors in Early and Metastatic HR-Positive, HER2-Negative Breast Cancer\nGong G, Brown BR, Pandya S, Caetano M, Legare R, Taghzout S, Ramos M, Liu J, Hood A, Zummo M, Lustberg M.\nNCCN Annual Conference, 2026. JNCCN 2026; 24(3.5):HSR26-243.\n\nImproving Identification and Enrollment in HR+/HER2− Breast Cancer Trials Using AI Clinical Trial Patient Matching Tool\nGong G, Liu J, Pandya S, Xie J, Parikh J, Fischbach N, Kunz P, Pusztai L, Lustberg M.\nSan Antonio Breast Cancer Symposium, San Antonio, TX, 2025.\n\nEvaluating Underrepresentation in Breast Cancer Clinical Trial Enrollment at Yale Cancer Center: A Retrospective Demographic Study\nGong G, Liu J, Taylor M, Pandya S, Taborda C, Xie J, Parikh J, Wei W, Stefanou M, Kunz P, Fischbach N, Battaglia T, Mendez L, Gaddy J, Krop I, LoRusso P, Lustberg M, Silber A.\nSan Antonio Breast Cancer Symposium, San Antonio, TX, 2025.\n\nEarly Outcomes from the IMPACCT Project (Improving Participation in Cancer Clinical Trials)\nTaylor M, Stefanou M, Gong G, Lustberg M, Silber A.\nSan Antonio Breast Cancer Symposium, San Antonio, TX, 2025.\n\nProspective Evaluation of an AI-Powered Clinical Trial Patient Matching (CTPM) System in Myelodysplastic Syndromes and Multiple Myeloma\nTaborda C, Gong G, Douglas G, Liu J, Incoom A, Stahl M, Podoltsev N, Bewersdorf JP, Getz T, Stempel J, Kewan T, Lanino L, Bidikian A, Parker T, Bar N, Browning S, Halene S, Neparidze N, Zeidan A, Mendez L.\n67th ASH Annual Meeting. Blood 2025; 146(Suppl 1):1086."
+    "text": "Selected conference abstracts & presentations\nPatient- and Clinician-Informed Development of an Epic-Integrated ePRO Tool to Support CDK4/6 Inhibitor Persistence\nCaetano ML, Taghzout S, Gong G, Liu J, Lustberg MB.\nJCO Oncology Practice 2026; 22(10_suppl):418.\n\nAutomated Eligibility Screening for Adjuvant CDK4/6 Inhibitors in High-Risk HR+/HER2− Early Breast Cancer Using Natural Language Processing\nLiu J, Pandya S, Brown BR, Caetano ML, Taghzout S, Ramos M, Hood A, Zummo M, Wei W, Legare R, Lustberg M, Gong G.\nASCO Annual Meeting, 2026. Journal of Clinical Oncology 2026; 44(16_suppl):e23303.\n\nLearning from the Literature: An AI-Assisted Bayesian Framework for Evidence-Driven Oncology Trial Design\nGong G, Roychoudhury S, Meisner A, Pusztai L, Goldberg SB, Wei W.\nASCO Annual Meeting, 2026. Journal of Clinical Oncology 2026; 44(16_suppl):e23010.\n\nAssociation Between Area Deprivation Index (ADI) and Treatment Persistence with CDK4/6 Inhibitors in HR+/HER2− Breast Cancer\nCaetano ML, Liu J, Brown BR, Gong G, Pandya S, Taghzout S, Ramos M, et al.\nAACR Annual Meeting, 2026. Cancer Research 2026; 86(7_Supplement):6648.\n\nReal-World Persistence with CDK4/6 Inhibitors in Early and Metastatic HR-Positive, HER2-Negative Breast Cancer\nGong G, Brown BR, Pandya S, Caetano M, Legare R, Taghzout S, Ramos M, Liu J, Hood A, Zummo M, Lustberg M.\nNCCN Annual Conference, 2026. JNCCN 2026; 24(3.5):HSR26-243.\n\nImproving Identification and Enrollment in HR+/HER2− Breast Cancer Trials Using AI Clinical Trial Patient Matching Tool\nLiu J, Gong G, Pandya S, Xie J, Parikh J, Fischbach N, Kunz P, Pusztai L, Lustberg M.\nSan Antonio Breast Cancer Symposium, San Antonio, TX, 2025. Clinical Cancer Research 2026; 32(4_Supplement):PS2-02-14.\n\nEvaluating Underrepresentation in Breast Cancer Clinical Trial Enrollment at Yale Cancer Center: A Retrospective Demographic Study\nGong G, Liu J, Taylor M, Pandya S, Taborda C, Xie J, Parikh J, Wei W, Stefanou M, Kunz P, Fischbach N, Battaglia T, Mendez L, Gaddy J, Krop I, LoRusso P, Lustberg M, Silber A.\nSan Antonio Breast Cancer Symposium, San Antonio, TX, 2025. Clinical Cancer Research 2026; 32(4_Supplement):PS4-11-25.\n\nEarly Outcomes from the IMPACCT Project (Improving Participation in Cancer Clinical Trials)\nTaylor M, Stefanou M, Gong G, Lustberg M, Silber A.\nSan Antonio Breast Cancer Symposium, San Antonio, TX, 2025. Clinical Cancer Research 2026; 32(4_Supplement):PD1-04.\n\nProspective Evaluation of an AI-Powered Clinical Trial Patient Matching (CTPM) System in Myelodysplastic Syndromes and Multiple Myeloma\nTaborda C, Gong G, Douglas G, Liu J, Incoom A, Stahl M, Podoltsev N, Bewersdorf JP, Getz T, Stempel J, Kewan T, Lanino L, Bidikian A, Parker T, Bar N, Browning S, Halene S, Neparidze N, Zeidan A, Mendez L.\n67th ASH Annual Meeting. Blood 2025; 146(Suppl 1):1086."
   },
   {
     "objectID": "projects.html",
@@ -105,116 +133,39 @@
     "text": "Research informatics infrastructure\n\n\n\n\n\nWe contribute to Yale-wide informatics initiatives including:\n\nPatient recruitment workflows connecting primary care providers through the EMR and patient portal\nReal-time specimen identification for collaborative biobanking\nComputational phenotyping pipelines for precision medicine\nBlockchain-based data integrity validation (TrialChain)\n\nThese projects build on Dr. Gong’s experience at Epic Systems, InterSystems, the Yale/YNHH Center for Outcomes Research and Evaluation (CORE), and over a decade of health IT development prior to joining Yale School of Medicine."
   },
   {
-    "objectID": "people.html",
-    "href": "people.html",
-    "title": "People",
+    "objectID": "join.html",
+    "href": "join.html",
+    "title": "Join the Lab",
     "section": "",
-    "text": "Associate Research Scientist\nDepartment of Medical Oncology and Hematology\nYale School of Medicine · Yale Cancer Center\nGuannan Gong leads research at the intersection of clinical informatics, artificial intelligence, and oncology. His work focuses on digital phenotyping from electronic health records, clinical trial patient matching, and scalable NLP methods for structuring trial eligibility criteria. He is the founder of CtrlTrial, which translates lab research into tools for real-time clinical trial recruitment.\nEducation\n\nPhD, Computational Biology and Bioinformatics — Yale University (2021)\nMS, Computer Science — Columbia University (2009)\n\nContact: guannan.gong@yale.edu · Yale profile · ORCID 0000-0002-4972-6705"
+    "text": "The Gong Lab welcomes trainees and collaborators who are passionate about using AI and informatics to improve cancer care and clinical trial access."
   },
   {
-    "objectID": "people.html#principal-investigator",
-    "href": "people.html#principal-investigator",
-    "title": "People",
-    "section": "",
-    "text": "Associate Research Scientist\nDepartment of Medical Oncology and Hematology\nYale School of Medicine · Yale Cancer Center\nGuannan Gong leads research at the intersection of clinical informatics, artificial intelligence, and oncology. His work focuses on digital phenotyping from electronic health records, clinical trial patient matching, and scalable NLP methods for structuring trial eligibility criteria. He is the founder of CtrlTrial, which translates lab research into tools for real-time clinical trial recruitment.\nEducation\n\nPhD, Computational Biology and Bioinformatics — Yale University (2021)\nMS, Computer Science — Columbia University (2009)\n\nContact: guannan.gong@yale.edu · Yale profile · ORCID 0000-0002-4972-6705"
+    "objectID": "join.html#who-were-looking-for",
+    "href": "join.html#who-were-looking-for",
+    "title": "Join the Lab",
+    "section": "Who we’re looking for",
+    "text": "Who we’re looking for\nWe are interested in working with students and researchers who have backgrounds in:\n\nComputer science, bioinformatics, or computational biology\nClinical informatics and health data science\nNatural language processing and machine learning\nBiostatistics and epidemiology\nMedical oncology or related clinical fields\n\nPrior experience with electronic health records, OMOP, or clinical NLP is helpful but not required for all projects."
   },
   {
-    "objectID": "people.html#team",
-    "href": "people.html#team",
-    "title": "People",
-    "section": "Team",
-    "text": "Team\n\n\n\n\n\nJessica Liu\nPostgraduate Associate\nYale Cancer Center\nYale School of Medicine\nContact: jessica.liu.jl3722@yale.edu · Yale profile\n\n\n\n\n\n\n\nMichelle Song, MS\nPostgraduate Associate\nYale School of Medicine\nContact: michelle.song@yale.edu\n\n\n\n\n\n\n\nRobert Ke\nGraduate Student and Research Assistant\nYale School of Public Health\nContact: robert.ke@yale.edu\n\n\n\n\n\n\n\nYujie Zhang\nGraduate Student and Research Assistant\nYale School of Public Health\nContact: yujie.zhang@yale.edu\n\n\n\n\n\n\n\nKate Qi, MS\nResearch Assistant\nYale School of Medicine\nContact: qiplankton@outlook.com\n\n\n\n\n\n\n\nYiqi Liu\nGraduate Student and Research Assistant\nYale School of Public Health\nContact: yiqi.liu@yale.edu\n\n\n\n\n\n\n\nZhang Chen\nGraduate Student and Research Assistant\nYale School of Public Health\nContact: zhang.chen@yale.edu\n\n\n\n\n\n\n\nLeon Liu\nGraduate Student and Research Assistant\nYale School of Public Health\nContact: leon.liu@yale.edu"
+    "objectID": "join.html#opportunities",
+    "href": "join.html#opportunities",
+    "title": "Join the Lab",
+    "section": "Opportunities",
+    "text": "Opportunities\nYale graduate students & postdocs\nWe collaborate with programs in Computational Biology and Biomedical Informatics (CBB), Biomedical Informatics & Data Science, and related Yale departments. Contact Dr. Gong to discuss rotation projects, thesis work, or postdoctoral opportunities.\nYale medical and undergraduate students\nWe regularly mentor students on clinical informatics projects, including eligibility criteria NLP, trial matching evaluation, and EHR data analysis. Prior students have contributed to published protocols and software tools.\nVisiting scholars & collaborators\nWe welcome collaborations with investigators at other institutions working on clinical trial informatics, real-world evidence, or oncology AI."
   },
   {
-    "objectID": "people.html#alumni",
-    "href": "people.html#alumni",
-    "title": "People",
-    "section": "Alumni",
-    "text": "Alumni\nWe are grateful to former students and trainees who contributed to Gong Lab research during their time at Yale.\n\nJustin Xie — Yale College; clinical trial eligibility criteria NLP framework (JMIR Research Protocols, 2026)\nJeet Parikh — Yale College; clinical trial eligibility criteria NLP framework (JMIR Research Protocols, 2026)\nSameer Pandya, MS — Data Scientist; clinical trial patient matching and real-world EHR data informatics"
+    "objectID": "join.html#how-to-apply",
+    "href": "join.html#how-to-apply",
+    "title": "Join the Lab",
+    "section": "How to apply",
+    "text": "How to apply\nSend an email to guannan.gong@yale.edu with:\n\nA brief description of your research interests\nYour CV or resume\nRelevant code samples or publications (if available)\n\nWe review inquiries on a rolling basis and will follow up if there is a potential fit."
   },
   {
-    "objectID": "news.html",
-    "href": "news.html",
-    "title": "News",
-    "section": "",
-    "text": "November 2026 — Yale Faculty Innovation Award\nDr. Guannan Gong was recognized with a 2026 Yale Faculty Innovation Award for CTRLTRIAL, an AI-driven platform that matches patients to clinical trials through eligibility screening. The award honors Yale faculty whose inventions were licensed to startups in FY2026. Coverage also appeared from Yale School of Medicine, Yale Cancer Center, Smilow Cancer Hospital, and social channels.\nYale Ventures announcement → · Faculty Innovation Awards → · YSM News & Recognition → · Yale Cancer Center on X →\nSeptember 2026 — LEAD-ONC published in JCO Clinical Cancer Informatics\nOur LEAD-ONC platform for reconstructing survival data from oncology trial reports and supporting evidence-driven trial design was published.\nRead the paper →\nMarch 2026 — AI in Cancer Workshop: Advancing Precision Medicine through Interdisciplinary Innovation\nYale School of Medicine hosted a workshop on AI applications in cancer care and precision medicine.\nYale profile news →\nJanuary 2026 — Clinical Trial Patient Matching published in JCO Clinical Cancer Informatics\nOur CTPM system for semiautomated cancer trial prescreening was published, reporting validation across 29 oncology trials.\nRead the paper →"
-  },
-  {
-    "objectID": "news.html#section",
-    "href": "news.html#section",
-    "title": "News",
-    "section": "",
-    "text": "November 2026 — Yale Faculty Innovation Award\nDr. Guannan Gong was recognized with a 2026 Yale Faculty Innovation Award for CTRLTRIAL, an AI-driven platform that matches patients to clinical trials through eligibility screening. The award honors Yale faculty whose inventions were licensed to startups in FY2026. Coverage also appeared from Yale School of Medicine, Yale Cancer Center, Smilow Cancer Hospital, and social channels.\nYale Ventures announcement → · Faculty Innovation Awards → · YSM News & Recognition → · Yale Cancer Center on X →\nSeptember 2026 — LEAD-ONC published in JCO Clinical Cancer Informatics\nOur LEAD-ONC platform for reconstructing survival data from oncology trial reports and supporting evidence-driven trial design was published.\nRead the paper →\nMarch 2026 — AI in Cancer Workshop: Advancing Precision Medicine through Interdisciplinary Innovation\nYale School of Medicine hosted a workshop on AI applications in cancer care and precision medicine.\nYale profile news →\nJanuary 2026 — Clinical Trial Patient Matching published in JCO Clinical Cancer Informatics\nOur CTPM system for semiautomated cancer trial prescreening was published, reporting validation across 29 oncology trials.\nRead the paper →"
-  },
-  {
-    "objectID": "news.html#section-1",
-    "href": "news.html#section-1",
-    "title": "News",
-    "section": "2025",
-    "text": "2025\nDecember 2025 — Research presented at San Antonio Breast Cancer Symposium\nYale Cancer Center research advances, including informatics work relevant to trial matching, were presented at SABCS.\nYale Cancer Center →\nJuly 2025 — Blavatnik Accelerator Award\nDr. Gong’s translational biotech project was selected for the 2025 Blavatnik Accelerator Awards through Yale Ventures.\nYale Ventures announcement →\nMay 2025 — Eligibility criteria NLP framework protocol published\nOur JMIR Research Protocols paper describing the LLM-based eligibility criteria visualizer was published.\nRead the protocol →"
-  },
-  {
-    "objectID": "news.html#section-2",
-    "href": "news.html#section-2",
-    "title": "News",
-    "section": "2024",
-    "text": "2024\nNovember 2024 — Yale Cancer Center Catchment Area Research Award\nAwarded for research advancing clinical trial access in the Yale Cancer Center catchment area.\nJune 2024 — Yale New Haven Health Innovation Award\nCtrlTrial’s Clinical Trial Patient Matching system received the YNHH Innovation Award.\nYNHH announcement →"
-  },
-  {
-    "objectID": "news.html#section-3",
-    "href": "news.html#section-3",
-    "title": "News",
-    "section": "2022",
-    "text": "2022\nOctober 2022 — Yale Cancer Center T-TARE Award\nSupported development and validation of the OMOP-based clinical trial patient matching pipeline."
-  },
-  {
-    "objectID": "news.html#section-4",
-    "href": "news.html#section-4",
-    "title": "News",
-    "section": "2020",
-    "text": "2020\nMay 2020 — Startup Yale Rothberg Catalyzer Award\nRecognized early work on AI-driven clinical trial recruitment through Yale Tsai CITY."
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "Associate Research Scientist\nDepartment of Medical Oncology and Hematology\nYale School of Medicine\nYale Cancer Center\nEmail: guannan.gong@yale.edu\nPhone: (203) 200-2328\nOffice address\nYale Cancer Center\n333 Cedar Street\nNew Haven, CT 06510"
-  },
-  {
-    "objectID": "contact.html#guannan-gong-phd",
-    "href": "contact.html#guannan-gong-phd",
-    "title": "Contact",
-    "section": "",
-    "text": "Associate Research Scientist\nDepartment of Medical Oncology and Hematology\nYale School of Medicine\nYale Cancer Center\nEmail: guannan.gong@yale.edu\nPhone: (203) 200-2328\nOffice address\nYale Cancer Center\n333 Cedar Street\nNew Haven, CT 06510"
-  },
-  {
-    "objectID": "contact.html#links",
-    "href": "contact.html#links",
-    "title": "Contact",
-    "section": "Links",
-    "text": "Links\n\nYale School of Medicine profile\nYale CBB profile\nORCID\nCtrlTrial"
-  },
-  {
-    "objectID": "contact.html#collaboration-inquiries",
-    "href": "contact.html#collaboration-inquiries",
-    "title": "Contact",
-    "section": "Collaboration inquiries",
-    "text": "Collaboration inquiries\nFor research collaborations, data partnerships, or clinical trial informatics projects, please email Dr. Gong directly. For trainee and student opportunities, see Join the Lab."
-  },
-  {
-    "objectID": "funding.html",
-    "href": "funding.html",
-    "title": "Funding",
-    "section": "",
-    "text": "The Gong Lab is grateful for research and innovation support from the following organizations:"
-  },
-  {
-    "objectID": "funding.html#current-recent-support",
-    "href": "funding.html#current-recent-support",
-    "title": "Funding",
-    "section": "Current & recent support",
-    "text": "Current & recent support\nOur work has been supported through awards and collaborations including:\n\nYale Cancer Center — Translational-Targeted Area of Research Excellence (T-TARE) and Catchment Area Research Awards\nYale New Haven Health — Innovation Award for Clinical Trial Patient Matching\nTsai CITY at Yale — Rothberg Catalyzer Prize, Summer Fellowship, and Student Catalyst Award\nBlavatnik Fund for Innovation at Yale — Accelerator Award for AI-powered clinical trial matching\nConnecticut Innovations — BioPipeline and CTNext Entrepreneur Innovation Awards\nEli Lilly — Quality improvement initiatives in breast oncology\nASCO & Pfizer — Optimizing Biomarker and Genomic Testing in Prostate Cancer: Identifying Gaps and Implementing Quality Improvement Solutions\nSusan G. Komen Foundation — AI-assisted navigation for hereditary breast cancer testing"
+    "objectID": "join.html#related-programs-at-yale",
+    "href": "join.html#related-programs-at-yale",
+    "title": "Join the Lab",
+    "section": "Related programs at Yale",
+    "text": "Related programs at Yale\n\nYale Computational Biology and Biomedical Informatics (CBB)\nYale Cancer Center\nYale MD-PhD and MHS in Clinical Informatics & Data Science\nYale Tsai CITY — entrepreneurship & innovation"
   },
   {
     "objectID": "research.html",
@@ -259,39 +210,74 @@
     "text": "Methods & technologies\n\n\n\n\n\n\n\nArea\nMethods\n\n\n\n\nData standards\nOMOP CDM, FHIR integration\n\n\nNLP / AI\nClinical NLP, large language models, hybrid rules + ML pipelines\n\n\nData sources\nEHR (Epic), pathology, laboratory, CTMS, ClinicalTrials.gov\n\n\nDomains\nOncology clinical trials, real-world evidence, outcomes research"
   },
   {
-    "objectID": "join.html",
-    "href": "join.html",
-    "title": "Join the Lab",
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
     "section": "",
-    "text": "The Gong Lab welcomes trainees and collaborators who are passionate about using AI and informatics to improve cancer care and clinical trial access."
+    "text": "Associate Research Scientist\nDepartment of Medical Oncology and Hematology\nYale School of Medicine\nYale Cancer Center\nEmail: guannan.gong@yale.edu\nPhone: (203) 200-2328\nOffice address\nYale Cancer Center\n333 Cedar Street\nNew Haven, CT 06510"
   },
   {
-    "objectID": "join.html#who-were-looking-for",
-    "href": "join.html#who-were-looking-for",
-    "title": "Join the Lab",
-    "section": "Who we’re looking for",
-    "text": "Who we’re looking for\nWe are interested in working with students and researchers who have backgrounds in:\n\nComputer science, bioinformatics, or computational biology\nClinical informatics and health data science\nNatural language processing and machine learning\nBiostatistics and epidemiology\nMedical oncology or related clinical fields\n\nPrior experience with electronic health records, OMOP, or clinical NLP is helpful but not required for all projects."
+    "objectID": "contact.html#guannan-gong-phd",
+    "href": "contact.html#guannan-gong-phd",
+    "title": "Contact",
+    "section": "",
+    "text": "Associate Research Scientist\nDepartment of Medical Oncology and Hematology\nYale School of Medicine\nYale Cancer Center\nEmail: guannan.gong@yale.edu\nPhone: (203) 200-2328\nOffice address\nYale Cancer Center\n333 Cedar Street\nNew Haven, CT 06510"
   },
   {
-    "objectID": "join.html#opportunities",
-    "href": "join.html#opportunities",
-    "title": "Join the Lab",
-    "section": "Opportunities",
-    "text": "Opportunities\nYale graduate students & postdocs\nWe collaborate with programs in Computational Biology and Biomedical Informatics (CBB), Biomedical Informatics & Data Science, and related Yale departments. Contact Dr. Gong to discuss rotation projects, thesis work, or postdoctoral opportunities.\nYale medical and undergraduate students\nWe regularly mentor students on clinical informatics projects, including eligibility criteria NLP, trial matching evaluation, and EHR data analysis. Prior students have contributed to published protocols and software tools.\nVisiting scholars & collaborators\nWe welcome collaborations with investigators at other institutions working on clinical trial informatics, real-world evidence, or oncology AI."
+    "objectID": "contact.html#links",
+    "href": "contact.html#links",
+    "title": "Contact",
+    "section": "Links",
+    "text": "Links\n\nYale School of Medicine profile\nYale CBB profile\nORCID\nCtrlTrial"
   },
   {
-    "objectID": "join.html#how-to-apply",
-    "href": "join.html#how-to-apply",
-    "title": "Join the Lab",
-    "section": "How to apply",
-    "text": "How to apply\nSend an email to guannan.gong@yale.edu with:\n\nA brief description of your research interests\nYour CV or resume\nRelevant code samples or publications (if available)\n\nWe review inquiries on a rolling basis and will follow up if there is a potential fit."
+    "objectID": "contact.html#collaboration-inquiries",
+    "href": "contact.html#collaboration-inquiries",
+    "title": "Contact",
+    "section": "Collaboration inquiries",
+    "text": "Collaboration inquiries\nFor research collaborations, data partnerships, or clinical trial informatics projects, please email Dr. Gong directly. For trainee and student opportunities, see Join the Lab."
   },
   {
-    "objectID": "join.html#related-programs-at-yale",
-    "href": "join.html#related-programs-at-yale",
-    "title": "Join the Lab",
-    "section": "Related programs at Yale",
-    "text": "Related programs at Yale\n\nYale Computational Biology and Biomedical Informatics (CBB)\nYale Cancer Center\nYale MD-PhD and MHS in Clinical Informatics & Data Science\nYale Tsai CITY — entrepreneurship & innovation"
+    "objectID": "news.html",
+    "href": "news.html",
+    "title": "News",
+    "section": "",
+    "text": "November 2026 — Yale Faculty Innovation Award\nDr. Guannan Gong was recognized with a 2026 Yale Faculty Innovation Award for CTRLTRIAL, an AI-driven platform that matches patients to clinical trials through eligibility screening. The award honors Yale faculty whose inventions were licensed to startups in FY2026. Coverage also appeared from Yale School of Medicine, Yale Cancer Center, Smilow Cancer Hospital, and social channels.\nYale Ventures announcement → · Faculty Innovation Awards → · YSM News & Recognition → · Yale Cancer Center on X →\nSeptember 2026 — LEAD-ONC published in JCO Clinical Cancer Informatics\nOur LEAD-ONC platform for reconstructing survival data from oncology trial reports and supporting evidence-driven trial design was published.\nRead the paper →\nMarch 2026 — AI in Cancer Workshop: Advancing Precision Medicine through Interdisciplinary Innovation\nYale School of Medicine hosted a workshop on AI applications in cancer care and precision medicine.\nYale profile news →\nJanuary 2026 — Clinical Trial Patient Matching published in JCO Clinical Cancer Informatics\nOur CTPM system for semiautomated cancer trial prescreening was published, reporting validation across 29 oncology trials.\nRead the paper →"
+  },
+  {
+    "objectID": "news.html#section",
+    "href": "news.html#section",
+    "title": "News",
+    "section": "",
+    "text": "November 2026 — Yale Faculty Innovation Award\nDr. Guannan Gong was recognized with a 2026 Yale Faculty Innovation Award for CTRLTRIAL, an AI-driven platform that matches patients to clinical trials through eligibility screening. The award honors Yale faculty whose inventions were licensed to startups in FY2026. Coverage also appeared from Yale School of Medicine, Yale Cancer Center, Smilow Cancer Hospital, and social channels.\nYale Ventures announcement → · Faculty Innovation Awards → · YSM News & Recognition → · Yale Cancer Center on X →\nSeptember 2026 — LEAD-ONC published in JCO Clinical Cancer Informatics\nOur LEAD-ONC platform for reconstructing survival data from oncology trial reports and supporting evidence-driven trial design was published.\nRead the paper →\nMarch 2026 — AI in Cancer Workshop: Advancing Precision Medicine through Interdisciplinary Innovation\nYale School of Medicine hosted a workshop on AI applications in cancer care and precision medicine.\nYale profile news →\nJanuary 2026 — Clinical Trial Patient Matching published in JCO Clinical Cancer Informatics\nOur CTPM system for semiautomated cancer trial prescreening was published, reporting validation across 29 oncology trials.\nRead the paper →"
+  },
+  {
+    "objectID": "news.html#section-1",
+    "href": "news.html#section-1",
+    "title": "News",
+    "section": "2025",
+    "text": "2025\nDecember 2025 — Research presented at San Antonio Breast Cancer Symposium\nYale Cancer Center research advances, including informatics work relevant to trial matching, were presented at SABCS.\nYale Cancer Center →\nJuly 2025 — Blavatnik Accelerator Award\nDr. Gong’s translational biotech project was selected for the 2025 Blavatnik Accelerator Awards through Yale Ventures.\nYale Ventures announcement →\nMay 2025 — Eligibility criteria NLP framework protocol published\nOur JMIR Research Protocols paper describing the LLM-based eligibility criteria visualizer was published.\nRead the protocol →"
+  },
+  {
+    "objectID": "news.html#section-2",
+    "href": "news.html#section-2",
+    "title": "News",
+    "section": "2024",
+    "text": "2024\nNovember 2024 — Yale Cancer Center Catchment Area Research Award\nAwarded for research advancing clinical trial access in the Yale Cancer Center catchment area.\nJune 2024 — Yale New Haven Health Innovation Award\nCtrlTrial’s Clinical Trial Patient Matching system received the YNHH Innovation Award.\nYNHH announcement →"
+  },
+  {
+    "objectID": "news.html#section-3",
+    "href": "news.html#section-3",
+    "title": "News",
+    "section": "2022",
+    "text": "2022\nOctober 2022 — Yale Cancer Center T-TARE Award\nSupported development and validation of the OMOP-based clinical trial patient matching pipeline."
+  },
+  {
+    "objectID": "news.html#section-4",
+    "href": "news.html#section-4",
+    "title": "News",
+    "section": "2020",
+    "text": "2020\nMay 2020 — Startup Yale Rothberg Catalyzer Award\nRecognized early work on AI-driven clinical trial recruitment through Yale Tsai CITY."
   },
   {
     "objectID": "index.html",
@@ -299,5 +285,19 @@
     "title": "The Gong Lab",
     "section": "",
     "text": "Yale School of Medicine · Yale Cancer Center\n      AI for oncology trials, real-world evidence, and precision cancer care\n      We build clinical informatics and machine learning systems that match patients to trials, structure eligibility at scale, and turn EHR data into actionable research.\n      \n        Explore research\n        View projects\n      \n    \n  \n\n  \n    \n      30+\n      Oncology trials validated with CTPM\n    \n    \n      53K+\n      Trials analyzed for eligibility intelligence\n    \n    \n      OMOP · ML · NLP · LLM\n      Hybrid AI pipelines on real-world EHR data\n    \n  \n\n  \n    \n      Research focus\n      Four interconnected areas where we develop methods and deploy them in cancer care.\n    \n    \n      \n        \n        \n          Clinical trial patient matching\n          Real-time OMOP-based prescreening across structured and unstructured EHR data.\n        \n      \n      \n        \n        \n          Eligibility criteria intelligence\n          NLP and LLM pipelines to structure, cluster, and visualize trial criteria at scale.\n        \n      \n      \n        \n        \n          Real-world data & EHR science\n          Computational phenotyping, data integrity, and predictive modeling for research.\n        \n      \n      \n        \n        \n          Equitable trial access\n          Methods designed to reach underserved and underrepresented patient populations.\n        \n      \n    \n  \n\n  \n    \n      \n        From methods to impact\n        Led by Guannan Gong, PhD, the lab integrates electronic health records, clinical NLP, large language models, and trial evidence synthesis. Our research informs CtrlTrial—translating lab work into tools for real-time clinical trial recruitment at Yale and beyond.\n        \n          2026 — Yale Faculty Innovation Award for CTRLTRIAL AI trial matching\n          2026 — LEAD-ONC published in JCO Clinical Cancer Informatics\n          2026 — CTPM validated across 29 oncology trials (JCO Clinical Cancer Informatics)\n        \n      \n      \n        \n      \n    \n  \n\n  \n    Affiliations\n    Yale School of Medicine\n    Yale Cancer Center\n    Computational Biology & Biomedical Informatics"
+  },
+  {
+    "objectID": "funding.html",
+    "href": "funding.html",
+    "title": "Funding",
+    "section": "",
+    "text": "The Gong Lab is grateful for research and innovation support from the following organizations:"
+  },
+  {
+    "objectID": "funding.html#current-recent-support",
+    "href": "funding.html#current-recent-support",
+    "title": "Funding",
+    "section": "Current & recent support",
+    "text": "Current & recent support\nOur work has been supported through awards and collaborations including:\n\nYale Cancer Center — Translational-Targeted Area of Research Excellence (T-TARE) and Catchment Area Research Awards\nYale New Haven Health — Innovation Award for Clinical Trial Patient Matching\nTsai CITY at Yale — Rothberg Catalyzer Prize, Summer Fellowship, and Student Catalyst Award\nBlavatnik Fund for Innovation at Yale — Accelerator Award for AI-powered clinical trial matching\nConnecticut Innovations — BioPipeline and CTNext Entrepreneur Innovation Awards\nEli Lilly — Quality improvement initiatives in breast oncology\nASCO & Pfizer — Optimizing Biomarker and Genomic Testing in Prostate Cancer: Identifying Gaps and Implementing Quality Improvement Solutions\nSusan G. Komen Foundation — AI-assisted navigation for hereditary breast cancer testing"
   }
 ]

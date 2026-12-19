@@ -135,7 +135,7 @@ Framework for selecting compatible external trials and synthesizing control-arm 
 
 **StochIKM: Automated High-Fidelity Reconstruction of Individual Patient Data from Published Kaplan–Meier Curves**
 
-Ke L, Zelterman D, Wei W, Gong G.
+Ke L, Song M, Zhang Y, Zelterman D, Wei W, Gong G.
 
 *arXiv* 2026. [arXiv:2610.29122](https://arxiv.org/abs/2610.29122)
 
@@ -213,9 +213,9 @@ NCCN Annual Conference, 2026. *JNCCN* 2026; 24(3.5):HSR26-243.
 
 **Improving Identification and Enrollment in HR+/HER2− Breast Cancer Trials Using AI Clinical Trial Patient Matching Tool**
 
-Gong G, Liu J, Pandya S, Xie J, Parikh J, Fischbach N, Kunz P, Pusztai L, Lustberg M.
+Liu J, Gong G, Pandya S, Xie J, Parikh J, Fischbach N, Kunz P, Pusztai L, Lustberg M.
 
-San Antonio Breast Cancer Symposium, San Antonio, TX, 2025.
+San Antonio Breast Cancer Symposium, San Antonio, TX, 2025. *Clinical Cancer Research* 2026; 32(4_Supplement):PS2-02-14.
 
 ---
 
@@ -223,7 +223,7 @@ San Antonio Breast Cancer Symposium, San Antonio, TX, 2025.
 
 Gong G, Liu J, Taylor M, Pandya S, Taborda C, Xie J, Parikh J, Wei W, Stefanou M, Kunz P, Fischbach N, Battaglia T, Mendez L, Gaddy J, Krop I, LoRusso P, Lustberg M, Silber A.
 
-San Antonio Breast Cancer Symposium, San Antonio, TX, 2025.
+San Antonio Breast Cancer Symposium, San Antonio, TX, 2025. *Clinical Cancer Research* 2026; 32(4_Supplement):PS4-11-25.
 
 ---
 
@@ -231,7 +231,7 @@ San Antonio Breast Cancer Symposium, San Antonio, TX, 2025.
 
 Taylor M, Stefanou M, Gong G, Lustberg M, Silber A.
 
-San Antonio Breast Cancer Symposium, San Antonio, TX, 2025.
+San Antonio Breast Cancer Symposium, San Antonio, TX, 2025. *Clinical Cancer Research* 2026; 32(4_Supplement):PD1-04.
 
 ---
 
