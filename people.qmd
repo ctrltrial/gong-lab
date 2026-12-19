@@ -55,25 +55,10 @@ Yale School of Medicine
 ::: {.g-col-12 .g-col-md-9}
 ### Michelle Song, MS
 
-**Research Assistant**  
+**Postgraduate Associate**  
 Yale School of Medicine
 
 **Contact:** [michelle.song@yale.edu](mailto:michelle.song@yale.edu)
-:::
-:::
-
-::: {.grid .person-profile}
-::: {.g-col-12 .g-col-md-3}
-![](images/people/kate-qi.png){.person-photo width=100% alt="Kate Qi, MS"}
-:::
-
-::: {.g-col-12 .g-col-md-9}
-### Kate Qi, MS
-
-**Research Assistant**  
-Yale School of Medicine
-
-**Contact:** [qiplankton@outlook.com](mailto:qiplankton@outlook.com)
 :::
 :::
 
@@ -104,6 +89,66 @@ Yale School of Public Health
 Yale School of Public Health
 
 **Contact:** [yujie.zhang@yale.edu](mailto:yujie.zhang@yale.edu)
+:::
+:::
+
+::: {.grid .person-profile}
+::: {.g-col-12 .g-col-md-3}
+![](images/people/kate-qi.png){.person-photo width=100% alt="Kate Qi, MS"}
+:::
+
+::: {.g-col-12 .g-col-md-9}
+### Kate Qi, MS
+
+**Research Assistant**  
+Yale School of Medicine
+
+**Contact:** [qiplankton@outlook.com](mailto:qiplankton@outlook.com)
+:::
+:::
+
+::: {.grid .person-profile}
+::: {.g-col-12 .g-col-md-3}
+![](images/people/yiqi-liu.png){.person-photo width=100% alt="Yiqi Liu"}
+:::
+
+::: {.g-col-12 .g-col-md-9}
+### Yiqi Liu
+
+**Graduate Student and Research Assistant**  
+Yale School of Public Health
+
+**Contact:** [yiqi.liu@yale.edu](mailto:yiqi.liu@yale.edu)
+:::
+:::
+
+::: {.grid .person-profile}
+::: {.g-col-12 .g-col-md-3}
+![](images/people/zhang-chen.png){.person-photo width=100% alt="Zhang Chen"}
+:::
+
+::: {.g-col-12 .g-col-md-9}
+### Zhang Chen
+
+**Graduate Student and Research Assistant**  
+Yale School of Public Health
+
+**Contact:** [zhang.chen@yale.edu](mailto:zhang.chen@yale.edu)
+:::
+:::
+
+::: {.grid .person-profile}
+::: {.g-col-12 .g-col-md-3}
+![](images/people/leon-liu.png){.person-photo width=100% alt="Leon Liu"}
+:::
+
+::: {.g-col-12 .g-col-md-9}
+### Leon Liu
+
+**Graduate Student and Research Assistant**  
+Yale School of Public Health
+
+**Contact:** [leon.liu@yale.edu](mailto:leon.liu@yale.edu)
 :::
 :::
 
